@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fim google fonts -->
+    <!-- inicio bootstrap icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <!-- fim bootstrap icons -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+      defer
+    ></script>
+
+    <script src="/javascript/menu.js" defer></script>
+    <script src="/javascript/form.js" defer></script>
+
+    <title>EdilsonEngenharia</title>
+  </head>
+  <body>
+    <header>
+      <div class="interface">
+        <div class="logo">
+          <a href="/html/obrigado.html">
+            <img src="/img/logo edilson engenharia-Photoroom.png" alt="" />
+          </a>
+          <a href="">
+            <h2 class="logo-edilson">
+              Edilson
+              <p>Engenharia Civil</p>
+            </h2>
+          </a>
+        </div>
+        <!--fim logo-->
+        <nav class="menu-desktop">
+          <ul class="menu">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#about">Sobre Nós</a></li>
+          </ul>
+        </nav>
+        <div class="btn-contato">
+          <a href="">
+            <button>Contato</button>
+          </a>
+        </div>
+        <div class="btn-abrir-menu" id="btn-menu">
+          <i class="bi bi-list"></i>
+        </div>
+        <div class="menu-mobile" id="menu-mobile">
+          <div class="btn-fechar" id="fechar-menu">
+            <i class="bi bi-x-lg"></i>
+          </div>
+          <nav>
+            <ul class="menu">
+              <li><a href="index.html">Início</a></li>
+              <li><a href="#">Serviços</a></li>
+              <li><a href="#">Sobre Nós</a></li>
+              <li><a href="#">Contato</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="overlay-menu" id="overlay-menu"></div>
+      </div>
+      <!--fim interface-->
+    </header>
+    <main>
+      <section class="topo-do-site">
+        <div class="interface">
+          <div class="flex">
+            <div class="txt-topo-site">
+              <h1>TRANSFORMANDO SONHOS EM REALIDADE<span>.</span></h1>
+              <p>
+                Oferecemos serviços como projetos inovadores, laudos técnicos,
+                avaliações de imóveis e reformas, sempre com foco na excelência
+                e personalização. Nossa equipe tem experiência e inovação para
+                entregar soluções seguras, funcionais e esteticamente
+                diferenciadas. Transforme seu espaço com quem entende de
+                engenharia e valorize cada detalhe do seu projeto.
+              </p>
+            </div>
+            <div class="img-topo-site">
+              <img src="/img/edilsonwpp.png" alt="" style="width: 300px" />
+            </div>
+          </div>
+        </div>
+        <!--interface -->
+      </section>
+      <!--topo-do-site-->
+      <section class="serviços">
+        <div class="interface">
+          <h2 class="titulo">Serviços</h2>
+          <div class="flex">
+            <div class="serviços-box">
+              <a href=""><img src="/img/001_8b89a589e6.webp" /></a>
+              <h3>Projetos</h3>
+              <p>
+                ✨ Conheça nossos projetos: inovação, sustentabilidade e
+                precisão transformando ideias em grandes construções! 🏗️
+              </p>
+            </div>
+            <div class="serviços-box">
+              <a href=""><img src="/img/reforma.jpg" /></a>
+              <h3>Reformas</h3>
+              <p>
+                ✨ Dê um novo significado ao seu ambiente com soluções
+                inteligentes e sustentáveis. 🏡
+              </p>
+            </div>
+            <div class="serviços-box">
+              <a href=""><img src="/img/laudos.jpg" /></a>
+              <h3>Laudos</h3>
+              <p>
+                ✨Conte com análises detalhadas e profissionais qualificados
+                para decisões seguras e assertivas. 🏗️
+              </p>
+            </div>
+            <div class="serviços-box">
+              <a href=""><img src="/img/avaliação de imoveis.jpg" /></a>
+              <h3>Avaliação de Imoveis</h3>
+              <p>
+                ✨ Conte com análises técnicas confiáveis e profissionais
+                especializados para garantir segurança em suas negociações. 🏠
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--serviços -->
+      <section class="sobre">
+        <div class="interface">
+          <div class="flex">
+            <div class="img-sobre">
+              <img src="/img/edilsonwpp-Photoroom.png" alt="" />
+            </div>
+
+            <div class="txt-sobre">
+              <h2>MUITO PRAZER, <span>SOU EDILSON ENGENHARIA</span></h2>
+              <p>
+                A Edilson Engenharia é uma empresa de engenharia civil
+                comprometida em oferecer soluções completas e eficientes para
+                cada projeto. Atuamos com foco na qualidade, garantindo que
+                todos os serviços sejam executados com excelência técnica,
+                segurança e atenção aos detalhes.
+              </p>
+              <p>
+                Nosso objetivo é unir preço acessível e resultados de alto
+                padrão, proporcionando obras, reformas e avaliações com o melhor
+                custo-benefício do mercado.
+              </p>
+              <p>
+                Com uma equipe experiente e processos bem estruturados,
+                priorizamos a rapidez na entrega, sem abrir mão da qualidade e
+                da satisfação de nossos clientes. Nossa empresa tem como
+                compromisso transformar cada projeto em um exemplo de
+                eficiência, confiança e profissionalismo.
+              </p>
+              <div class="btn-social">
+                <a href="https://www.instagram.com/edilsonengenharia?igsh=dno4Mml4bWs5ZXN2" target="_blank"
+                  ><button><i class="bi bi-instagram"></i></button
+                ></a>
+                <a href="https://www.facebook.com/share/1AcihUj9Wy/" target="_blank"
+                  ><button><i class="bi bi-facebook"></i></button
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--sobre-->
+      <section class="formulario">
+        <div class="interface">
+          <h2 class="titulo1">Fale <span>Comigo</span></h2>
+          <form method="post" data-form id="form-contato">
+            <div class="formInput">
+              <input
+                type="text"
+                name="name"
+                placeholder="Seu Nome Completo: *"
+                id="name"
+              />
+              <small id="erro-name" class="erro"></small>
+
+              <input
+                type="email"
+                name="email"
+                placeholder="Seu e-mail: *"
+                id="email"
+              />
+              <small id="erro-email" class="erro"></small>
+
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Sua Mensagem *"
+              ></textarea>
+              <small id="erro-message" class="erro"></small>
+
+              <button type="submit" id="btn-enviar">
+                <span class="texto-btn">Enviar</span>
+                <span class="loading" style="display: none">Enviando...</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <!--formulario-->
+    </main>
+    <footer>
+      <div class="interface">
+        <div class="line-footer">
+          <div class="flex">
+            <div class="logo-footer">
+              <img src="/img/logo edilson engenharia-Photoroom.png" />
+            </div>
+            <div class="btn-social">
+              <a href="https://www.instagram.com/edilsonengenharia?igsh=dno4Mml4bWs5ZXN2" target="_blank"
+                ><button><i class="bi bi-instagram"></i></button
+              ></a>
+              <a href="https://www.facebook.com/share/1AcihUj9Wy/" target="_blank"
+                ><button><i class="bi bi-facebook"></i></button
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="line-footer borda">
+          <p>
+            <i class="bi bi-envelope"></i
+            ><a href="mailto:edilson.engenharia01@gmail.com"
+              >edilson.engenharia01@gmail.com</a>
+               <button id="btnTopo">↑ Voltar ao topo</button>
+            
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,473 @@
+/* fontes */
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Estilo geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: black;
+  height: 100vh;
+}
+
+.interface {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.flex {
+  display: flex;
+  color: #bdb9b9;
+}
+
+.btn-contato button {
+  padding: 5px 20px;
+  font-size: 17px;
+  font-weight: 500;
+  background-color: #ffd700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover ,form .btn-enviar :hover{
+  color: #2c2b2b;
+  transform: scale(1.2);
+  transition: 0.5s;
+}
+
+h2.titulo {
+  color: #bdb9b9;
+  font-size: 35px;
+  text-align: center;
+}
+
+/* Estilo logo */
+.logo {
+  display: flex;
+  align-items: end;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.logo p {
+  font-size: large;
+}
+
+.logo a {
+  color: #706e6e;
+}
+
+/* Estilo do cabeçalho */
+header {
+  padding: 40px 4%;
+}
+
+header > .interface {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header nav.menu-desktop a {
+  color: #706e6e;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+header nav.menu-desktop a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+header nav.menu-desktop ul li {
+  display: inline-block;
+  padding: 0 40px;
+}
+
+header .btn-contato button:hover {
+  color: #2c2b2b;
+  transform: scale(1.2);
+}
+
+/*estilo menu mobile*/
+.btn-abrir-menu i{
+  color: #ffd700;
+  font-size: 40px;
+}
+
+.btn-abrir-menu i:hover{
+  background-color: #bdb9b9;
+  color: #000;
+}
+
+.menu-mobile{
+background-color: #2c2b2b;
+height: 100vh;
+position: fixed;
+top: 0;
+right: 0;
+z-index: 99999;
+width: 0%;
+color: #ffd700;
+overflow: hidden;
+transition: .3s;
+
+}
+
+.menu-mobile.abrir-menu{
+  width: 70%;
+  
+}
+.menu-mobile.abrir-menu ~ .overlay-menu{
+  display: block;
+}
+
+.menu-mobile nav ul{
+  text-align: right;
+  
+}
+
+.menu-mobile nav ul li a{
+  color:#ffd700;
+  font-size: 20px;
+  font-weight: 300px;
+  padding: 30px 8%;
+  display: block;
+}
+
+.menu-mobile nav ul li a:hover{
+  background-color: #bdb9b9;
+  color: #000;
+}
+.menu-mobile .btn-fechar {
+  padding: 20px 4%;
+  }
+
+  .menu-mobile .btn-fechar i{
+    font-size: 30px;
+  }
+
+.menu-mobile i:hover{
+  background-color: #bdb9b9;
+  color: #000;
+   
+}
+
+.overlay-menu{
+
+  background-color: #00000086;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 88888;
+  display: none;
+
+}
+
+
+
+/* Estilo topo site */
+section.topo-do-site {
+  padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+  align-items: center;
+  justify-content: center;
+  gap: 150px;
+}
+
+.txt-topo-site {
+  color: #bdb9b9;
+}
+
+.txt-topo-site span {
+  color: #ffd700;
+}
+.topo-do-site .txt-topo-site p {
+  margin: 40px 0;
+}
+
+.topo-do-site .img-topo-site img {
+  position: relative;
+  animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: 30px;
+  }
+}
+
+/* estilo dos serviços */
+section.serviços .interface .flex img {
+  width: 200px;
+  height: 100px;
+}
+
+section.serviços {
+  padding: 40px 4%;
+}
+
+section.serviços .flex {
+  gap: 15px;
+}
+
+.serviços .serviços-box {
+  padding: 40px;
+  border: 2px solid black;
+  margin-top: 30px;
+  border-radius: 20px;
+  color: #bdb9b9;
+  transition: 0.2s;
+}
+
+.serviços .serviços-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #bdb9b9;
+}
+
+.serviços .serviços-box h3 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+/* estilo do sobre */
+section.sobre {
+  padding: 40px 4%;
+}
+section.sobre img {
+  width: 300px;
+}
+section.sobre .flex {
+  align-items: center;
+  gap: 60px;
+}
+section.sobre .txt-sobre h2 {
+  font-size: 30px;
+  line-height: 40px;
+  margin-bottom: 30px;
+}
+
+section.sobre .txt-sobre h2 span {
+  color: #ffd700;
+  display: block;
+}
+
+section.sobre .txt-sobre p {
+  margin: 15px 0;
+  text-align: justify;
+}
+
+ .btn-social  button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ffd700;
+  font-size: 25px;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: 0.2s;
+}
+/*formulario*/
+.titulo1 {
+   color: #bdb9b9;
+  font-size: 40px;
+  text-align: center;
+}
+ span{
+  color: #ffd700;
+  
+}
+section.formulario{
+  padding: 80px 4%;
+}
+form{
+ 
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+form input,form textarea{
+  width: 100%;
+  background-color: #2c2b2b;
+  border: 0;
+  outline: 0;
+  padding: 20px 15px;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 18px;
+
+}
+form textarea{
+  resize: none;
+
+}
+section form button{
+  text-align: center;
+  background-color:#ffd700 ;
+  border: #706e6e;
+  width: 100px;
+ 
+}
+form button span{
+
+  
+  color: #2c2b2b;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.formInput{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.logo-footer img{
+  width:100px;
+}
+footer{
+  padding: 40px;
+  box-shadow: #706e6e;
+}
+
+footer .flex{
+  justify-content: space-between;
+}
+
+footer .line-footer{
+  padding: 20px 0;
+
+}
+.borda{
+  border-top: 2px solid #ffd700;
+}
+
+footer .line-footer p i {
+  color: #ffd700;
+  font-size: 22px;
+}
+
+footer .line-footer p a{
+  color: #fff;
+}
+.btn-abrir-menu{
+  display: none;
+}
+
+@media screen and (max-width:1200px){
+
+  /*classe geral*/
+
+  .btn-abrir-menu{
+  display: block;
+}
+
+  .flex{
+    flex-direction: column;
+  }
+  /*cabeçalho*/
+  .menu-desktop, .btn-contato{
+    display: none;
+  }
+
+  section.topo-do-site{
+    padding: 20px 8%;
+  }
+
+  .topo-do-site h1{
+    font-size: 25px;
+    line-height: 30px;
+  }
+
+  .topo-do-site .img-topo-site img {
+    width: 100%;
+  }
+
+  section.topo-do-site .flex {
+  gap: 50px;
+}
+
+section.serviços {
+  padding: 20px 8%;
+}
+section.sobre {
+  padding: 40px 8%;
+}
+
+
+footer .flex{
+  flex-direction: column;
+  gap: 20px;
+
+}
+footer .line-footer{
+  text-align: center;
+  padding: 30px;
+}
+
+}
+
+
+/*formulario*/
+button:disabled {
+ background: gray;
+
+}
+.erro {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.input-erro {
+  border: 2px solid red;
+}
+.loading {
+ display: none;
+}
+
+#btnTopo {
+  margin-top: 15px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #d0d400;
+  color:#000;
+  transition: 0.3s;
+}
+
+#btnTopo:hover {
+  background-color: #96a700;
+}
